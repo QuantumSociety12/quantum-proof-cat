@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0d0b">
+<meta name="description" content="Quantum Proof Cat — an open-source post-quantum cryptography playground.">
+<title>Quantum Proof Cat — PQC playground</title>
+<link rel="icon" href="./cat.png" type="image/png">
+  <script type="module" crossorigin src="./assets/index-eMwuZCYM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BMNCkjhy.css">
+</head>
+<body>
+<header class="header wrap">
+<a class="brand" href="#top"><img src="./cat.png" alt="" width="36" height="36"><span>QCAT<span class="accent">_</span></span></a>
+<nav aria-label="Main navigation"><a href="#lab">Lab</a><a href="#identity">Identity</a><a href="#about">About</a></nav>
+<a class="small-link" href="https://github.com/paulmillr/noble-post-quantum" target="_blank" rel="noopener noreferrer">Crypto library ↗</a>
+</header>
+<main id="top">
+<section class="hero wrap">
+<div class="hero-copy">
+<div class="eyebrow"><span class="indicator"></span> OPEN-SOURCE PQC EXPERIMENT</div>
+<h1>QUANTUM<br>PROOF <span>CAT<span class="cursor">_</span></span></h1>
+<p class="lede">The future is uncertain. The cat is curious.</p>
+<p class="description">Explore the mathematics designed to protect data in a post-quantum world. Real cryptography. One very pixelated cat.</p>
+<div class="actions"><a class="primary" href="#lab">Enter the lab <span>↘</span></a><a class="outline" href="#about">How it works</a></div>
+<div class="tags"><span>ML-KEM-768</span><span>ML-DSA-65</span><span>LOCAL EXECUTION</span></div>
+</div>
+<div class="hero-art">
+<div class="art-header"><span>QCAT_MASCOT.PNG</span><span>■ &nbsp; ■</span></div>
+<img class="mascot" src="./cat.png" alt="Neon lime cat made of glowing green and yellow pixels on black">
+<div class="art-footer"><span>SUBJECT: FELINE</span><span class="accent">STATUS: CURIOUS</span></div>
+</div>
+</section>
+<section id="lab" class="wrap section">
+<div class="section-head"><div><p class="eyebrow">THE CRYPTO LAB</p><h2>Run the experiment.</h2></div><p>Both participants run in your browser. No wallets, accounts, or transmissions.</p></div>
+<div class="lab-grid">
+<article class="panel">
+<div class="panel-title"><span class="symbol">↔</span><div><h3>Quantum shield</h3><p>ML-KEM-768 · FIPS 203 + AES-256-GCM</p></div></div>
+<p>Establish a shared secret, encrypt a message, recover it, and reject a modified ciphertext.</p>
+<label for="kem-message">Message to encrypt</label>
+<textarea id="kem-message" maxlength="2000" rows="3">The cat has nine lives.</textarea>
+<button id="kem-run" class="primary full">Run encryption demo <span>→</span></button>
+<div id="kem-output" class="terminal" role="status" aria-live="polite"><span class="muted">$ Awaiting experiment...</span></div>
+<button id="kem-copy" class="outline full" hidden>Copy demo results</button>
+</article>
+<article class="panel">
+<div class="panel-title"><span class="symbol">✓</span><div><h3>Quantum signature</h3><p>ML-DSA-65 · FIPS 204</p></div></div>
+<p>Sign a message with a fresh key pair and test whether its signature fails after the message changes.</p>
+<label for="sig-message">Message to sign</label>
+<textarea id="sig-message" maxlength="2000" rows="3">Authenticated by the cat.</textarea>
+<button id="sig-run" class="primary full">Sign &amp; verify <span>→</span></button>
+<div id="sig-output" class="terminal" role="status" aria-live="polite"><span class="muted">$ Awaiting experiment...</span></div>
+<button id="sig-copy" class="outline full" hidden>Copy demo results</button>
+</article>
+</div>
+</section>
+<section id="identity" class="wrap section identity">
+<div><p class="eyebrow">PIXEL IDENTITY</p><h2>Every key has a fingerprint.</h2><p>Run the encryption demo to generate a fresh public key. Its SHA-256 fingerprint becomes an abstract pixel pattern. This is a visual identifier, not another cryptographic protection.</p><code id="fingerprint">No key generated yet.</code><button class="outline" id="save-pixel" disabled>Download pixel identity</button></div>
+<div class="pixel-frame"><canvas id="pixel" width="256" height="256" role="img" aria-label="Public key fingerprint pixel pattern"></canvas><span>SHA-256 / 8 × 8 PIXELS</span></div>
+</section>
+<section id="about" class="wrap section about">
+<p class="eyebrow">UNDER THE HOOD</p><h2>Built on real standards.</h2>
+<div class="about-grid"><article><h3>01 / Establish</h3><p><a href="https://csrc.nist.gov/pubs/fips/203/final">ML-KEM (FIPS 203)</a> is a lattice-based key encapsulation mechanism designed to resist quantum attacks. It establishes a shared secret; it doesn't authenticate the other party.</p></article><article><h3>02 / Authenticate</h3><p><a href="https://csrc.nist.gov/pubs/fips/204/final">ML-DSA (FIPS 204)</a> creates digital signatures intended to resist quantum attacks. The demo verifies a message and detects changes to it.</p></article><article><h3>03 / Experiment</h3><p>Powered by <a href="https://github.com/paulmillr/noble-post-quantum">@noble/post-quantum</a> and browser Web Crypto. Fresh keys are created per run; no backend is required.</p></article></div>
+<div class="notice"><strong>What “Quantum Proof Cat” means</strong><p>It's a mascot and educational project, not a claim of absolute security. The website is not audited or FIPS-validated, and does not make any associated token, wallet, smart contract, or blockchain quantum-resistant. Do not enter sensitive data or use this lab for production key management.</p></div>
+</section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#top">QCAT<span class="accent">_</span></a><span>Open-source cryptography playground</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
