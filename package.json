@@ -1,0 +1,20 @@
+{
+  "name": "quantum-proof-cat",
+  "version": "0.1.0",
+  "description": "An educational post-quantum cryptography playground with a pixel cat mascot.",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@noble/post-quantum": "0.8.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.4"
+  }
+}
